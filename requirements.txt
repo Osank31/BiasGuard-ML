@@ -1,0 +1,13 @@
+opencv-python
+numpy
+ultralytics
+mediapipe
+tensorflow
+keras
+torch
+torchaudio
+torchvision   
+yt-dlp
+moviepy
+pydub
+streamlit

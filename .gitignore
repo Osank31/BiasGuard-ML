@@ -1,0 +1,9 @@
+__pycache__
+result_videos/
+edited_videos/
+sampled_videos/
+extracted_audio/
+final_audio/
+extracted_videos/
+final_videos/
+venv/
